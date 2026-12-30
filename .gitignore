@@ -1,0 +1,14 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.runtime/
+.runtime-*/
+.env
+
+# User data and generated results
+report_overleaf/
+report_overleaf.zip
+anh_da_xu_ly/
+*.pdf
